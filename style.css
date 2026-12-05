@@ -1,0 +1,178 @@
+
+/* General page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8BBD0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main container */
+
+.container {
+    background-color: white;
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+
+h1 {
+    color: #C2185B;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* Statistics */
+
+.stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-box {
+    background-color: #FCE4EC;
+
+    flex: 1;
+    padding: 15px;
+
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stat-box h3 {
+    color: #C2185B;
+    font-size: 25px;
+}
+
+.stat-box p {
+    color: #555;
+    font-size: 13px;
+}
+
+/* Input section */
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+
+    padding: 12px;
+    border: 2px solid #F8BBD0;
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 14px;
+    min-width: 0;
+}
+
+input:focus {
+    border-color: #C2185B;
+}
+
+/* Add button */
+
+button {
+    background-color: #C2185B;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #E53935;
+}
+
+/* Task heading */
+
+h2 {
+    color: #C2185B;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Individual task */
+
+li {
+    list-style: none;
+
+    background-color: #FCE4EC;
+
+    padding: 12px;
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Task text */
+
+.task-text {
+    flex: 1;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+/* Completed task */
+
+.completed {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Delete button */
+
+.delete-btn {
+    background-color: #E53935;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background-color: #B71C1C;
+}
+
+/* Empty list message */
+
+.empty-message {
+    text-align: center;
+    color: #999;
+    padding: 15px;
+}
